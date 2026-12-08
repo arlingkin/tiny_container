@@ -55,7 +55,7 @@
             android:configChanges="orientation|screenSize|keyboardHidden" />
         <activity
             android:name=".ui.page.Signal9Activity"
-            android:exported="true"
+            android:exported="false"
             android:configChanges="orientation|screenSize|keyboardHidden" />
         <activity
             android:name=".ui.page.OpenSourceLibsActivity"
