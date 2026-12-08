@@ -13,6 +13,7 @@ app/src/main/assets/rootfs.tar.zst
 
 # Built application files
 *.apk
+!apks/*.apk
 *.aab
 *.ap_
 *.aar
